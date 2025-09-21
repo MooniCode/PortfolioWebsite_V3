@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="224" height="264" viewBox="0 0 224 264">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+        fill-rule: evenodd;
+      }
+    </style>
+  </defs>
+  <path class="cls-1" d="M0.22,99.348V209.686l94.733,54.29V150.341Z"/>
+  <path class="cls-1" d="M0,64.62l111.877,59.565L223.754,64.84,111.877,0Z"/>
+  <path class="cls-1" d="M129.68,263.976l94.293-54.509V99.788L129.9,150.561Z"/>
+</svg>
