@@ -1,18 +1,3 @@
-.title {
-    font-family: inter;
-    text-align: center;
-    padding-top: 80px;
-    font-size: 1.5em;
-    font-weight: 200;
-    color: #ffffff;
-}
-.subTitle {
-    font-family: inter;
-    font-weight: bold;
-    text-align: center;
-    font-size: 2.5em;
-    color: #ffffff;
-}
 .portfolio-section {
     padding: 2rem 5%;
     max-width: 1400px;
@@ -68,7 +53,6 @@
     overflow: hidden;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
     position: relative;
-    cursor: pointer;
 }
 .project-card:hover {
     transform: translateY(-5px);

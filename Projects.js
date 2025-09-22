@@ -8,7 +8,7 @@ const projects = [
         video: "Videos/VID_BirdAssault.mp4",
         description: "",
         date: "29/12/2023",
-        link: "birdAssault.html"
+        link: "Projects/BirdAssault.html"
     },
     {
         id: 2,
@@ -17,8 +17,8 @@ const projects = [
         image: "Images/IMG_Diorama.jpg",
         video: "Videos/VID_Diorama.mp4",
         description: "This scene is set in norway where tv signal is scarce..",
-        date: "9/01/2023",
-        link: "Projects/windmill.html"
+        date: "9/01/2024",
+        link: "Projects/Diorama.html"
     },
     {
         id: 3,
@@ -28,7 +28,7 @@ const projects = [
         video: "Videos/VID_Robuddy.mp4",
         description: "He is a walking cable extender!",
         date: "08/12/2024",
-        link: "Projects/robuddy.html"
+        link: "Projects/Robuddy.html"
     },
     {
         id: 4,
@@ -38,7 +38,7 @@ const projects = [
         video: "Videos/VID_Kart.mp4",
         description: "",
         date: "16/01/2025",
-        link: "Projects/birdAssault.html"
+        link: "Projects/TheMonopolist.html"
     },
     {
         id: 5,
@@ -48,7 +48,7 @@ const projects = [
         video: "Videos/VID_TwoLeftJams.mp4",
         description: "This game was made by me and 4 friends for a game jam organised by DAE. It won us the first place out of over 20 other teams.",
         date: "03/04/2025",
-        link: "Projects/twoLeftJams.html"
+        link: "Projects/TwoLeftJams.html"
     },
     {
         id: 6,
@@ -57,18 +57,18 @@ const projects = [
         image: "Images/IMG_Windmill.png",
         video: "Videos/VID_Windmill.mp4",
         description: "This game was made by me and 4 friends for a game jam organised by DAE. It won us the first place out of over 20 other teams.",
-        date: "03/04/2025",
-        link: "Projects/twoLeftJams.html"
+        date: "06/05/2025",
+        link: "Projects/Windmill.html"
     },
     {
         id: 7,
         title: "Animation Not Found",
         category: "Games",
-        image: "Images/IMG_Windmill.png",
+        image: "Images/IMG_AnimationNotFound.jpg",
         video: "Videos/VID_Windmill.mp4",
         description: "My entry for the GMTK Game Jam 2025. It was made by just me in 4 days and managed to get #39 on creativity out of 10.000 other submissions",
-        date: "03/04/2025",
-        link: "Projects/twoLeftJams.html"
+        date: "03/08/2025",
+        link: "Projects/AnimationNotFound.html"
     },
 ];
 
@@ -76,21 +76,34 @@ const projects = [
 function createProjectCard(project) {
     return `
         <div class="project-card" data-category="${project.category.toLowerCase()}">
-            <a href="${project.link}" class="project-link">
-                <div class="media-container">
-                    <img src="${project.image}" alt="${project.title}" class="project-image">
-                    <video src="${project.video}" muted loop class="project-video"></video>
-                </div>
-                <div class="project-content">
-                    <span class="project-category">${project.category}</span>
-                    <h3 class="project-title">${project.title}</h3>
-                    <p class="project-description">${project.description}</p>
-                    <p class="project-date">${project.date}</p>
-                </div>
-            </a>
+            <div class="media-container">
+                <img src="${project.image}" alt="${project.title}" class="project-image">
+                <video src="${project.video}" muted loop class="project-video"></video>
+            </div>
+            <div class="project-content">
+                <span class="project-category">${project.category}</span>
+                <h3 class="project-title">${project.title}</h3>
+                <p class="project-description">${project.description}</p>
+                <p class="project-date">${project.date}</p>
+            </div>
         </div>
     `;
 }
+
+        //<div class="project-card" data-category="${project.category.toLowerCase()}">
+        //    <a href="${project.link}" class="project-link">
+        //        <div class="media-container">
+        //            <img src="${project.image}" alt="${project.title}" class="project-image">
+        //            <video src="${project.video}" muted loop class="project-video"></video>
+        //        </div>
+        //        <div class="project-content">
+        //            <span class="project-category">${project.category}</span>
+        //            <h3 class="project-title">${project.title}</h3>
+        //            <p class="project-description">${project.description}</p>
+        //            <p class="project-date">${project.date}</p>
+        //        </div>
+        //    </a>
+        //</div>
 
 // Function to load all projects
 function loadProjects() {
