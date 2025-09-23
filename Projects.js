@@ -65,7 +65,7 @@ const projects = [
         title: "Animation Not Found",
         category: "Games",
         image: "Images/IMG_AnimationNotFound.jpg",
-        video: "Videos/VID_Windmill.mp4",
+        video: "Videos/VID_AnimationNotFound.mp4",
         description: "My entry for the GMTK Game Jam 2025. It was made by just me in 4 days and managed to get #39 on creativity out of 10.000 other submissions",
         date: "03/08/2025",
         link: "Projects/AnimationNotFound.html"

@@ -13,14 +13,14 @@
 
     <!---- CSS links -->
     <link rel="stylesheet" href="main.css">
-    <link rel="stylesheet" href="projects.css">
+    <link rel="stylesheet" href="about.css">
 </head>
 
 <body>
     <header>
         <nav class="nav-left">
             <a href="/index.html">Portfolio</a>
-            <a href="/about.html">About</a>
+            <a href="/about.html"><b>About</b></a>
         </nav>
 
         <a href="/" class="logo">Immanuel Claerhout</a>
@@ -43,6 +43,58 @@
             </a>
         </div>
     </header>
+    <main>
+        <div class="about-content">
+            <div class="profile-section">
+                <img src="Images/instagramPic.jpg" alt="Immanuel Claerhout" class="profile-image">
+                
+                <div class="download-buttons">
+                    <a href="#" class="download-btn" onclick="openPDF('cv')">
+                        <svg class="download-icon" viewBox="0 0 24 24">
+                            <path d="M14,2H6A2,2 0 0,0 4,4V20A2,2 0 0,0 6,22H18A2,2 0 0,0 20,20V8L14,2M18,20H6V4H13V9H18V20Z" />
+                        </svg>
+                        CV
+                    </a>
+                    <a href="#" class="download-btn" onclick="openPDF('motivation')">
+                        <svg class="download-icon" viewBox="0 0 24 24">
+                            <path d="M14,2H6A2,2 0 0,0 4,4V20A2,2 0 0,0 6,22H18A2,2 0 0,0 20,20V8L14,2M18,20H6V4H13V9H18V20Z" />
+                        </svg>
+                        Motivation Letter
+                    </a>
+                </div>
+            </div>
+
+            <div class="info-section">
+                <p class="bio">
+                    I'm Immanuel. I'm a third year student at Digital Arts & Entertainment at Howest in Belgium. I've always been interested in all sorts of media and I love to see people smile because of something I created.
+                    In my free time I enjoy sports, friends and also working on my personal game projects!
+                    <br><br>
+                    I hope you like me portfolio and if you want to discuss anyting, you can reach me trough my social links or mail.
+
+                </p>
+
+                <div class="skills-section">
+                    <h3>Skills & Technologies</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">C#</div>
+                        <div class="skill-item">Blender</div>
+                        <div class="skill-item">Photoshop</div>
+                        <div class="skill-item">Unity</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+        <div id="pdfModal" class="pdf-modal">
+        <div class="pdf-modal-content">
+            <div class="pdf-header">
+                <div class="pdf-title" id="pdfTitle">Document</div>
+                <button class="close-btn" onclick="closePDF()">&times;</button>
+            </div>
+            <iframe id="pdfViewer" class="pdf-viewer" src=""></iframe>
+        </div>
+    </div>
 
     <footer>
         <div class="footer-social">
@@ -66,6 +118,8 @@
             Copyright © Immanuel Claerhout 2025 All rights reserved.
         </div>
     </footer>
+    
+    <script src="FileOpener.js"></script>
 </body>
 
 </html>
