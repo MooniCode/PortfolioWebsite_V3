@@ -13,7 +13,7 @@
 }
 
 body {
-    font-family: 'Arial', sans-serif;
+    font-family: Roboto;
     background: var(--background-color);
     color: var(--text-color);
     min-height: 100vh;
@@ -63,7 +63,6 @@ header {
     left: 50%;
     transform: translateX(-50%);
     font-size: 2rem;
-    font-weight: bold;
     color: #e2e8f0;
     text-decoration: none;
     transition: color 0.3s ease;

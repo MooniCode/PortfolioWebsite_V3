@@ -1,0 +1,43 @@
+.video-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+    padding-top: 400px;
+    min-height: 60vh;
+}
+
+.sunflower-video {
+    max-width: 80px;
+    width: 100%;
+    height: auto;
+}
+
+.contact-text {
+    margin-top: 30px;
+    font-size: 18px;
+    text-align: center;
+    line-height: 1.6;
+    padding-bottom: 120px;
+}
+
+.contact-text a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.contact-text a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .sunflower-video {
+        max-width: 300px;
+    }
+    
+    .contact-text {
+        font-size: 16px;
+    }
+}
